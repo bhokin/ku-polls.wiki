@@ -9,3 +9,5 @@ A web application that displays poll questions, allows a visitor to select a pol
 5. Visitors can see the results of a poll after the poll ended.
 
 ## Acceptance Criteria
+1. Application runs successfully and shows available polls.
+2. Voting results are displayed correctly.
