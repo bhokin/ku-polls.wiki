@@ -1,6 +1,5 @@
 ## KU Polls project documentation
 
 [[Vision Statement]]  
-[[Requirements]]
-[[Requirements]]
+[[Requirements]]  
 [[Iteration 1 Plan]]
