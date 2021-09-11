@@ -10,4 +10,4 @@ Another objective is to externalize configuration data for security and portabil
 ## Acceptance Criteria
 1. All unit tests pass.
 2. Polls can be voted only when the polling period.
-3. Polls can't be voted when unpublished poll.
+3. Polls can't be voted after the end date.
